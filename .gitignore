@@ -1,0 +1,28 @@
+﻿Node dependencies
+
+node_modules
+client/node_modules
+server/node_modules
+
+Python
+
+server/venv/
+server/pycache/
+*.pyc
+
+Credentials
+
+DO NOT UPLOAD YOUR GOOGLE KEY
+
+server/google-creds.json
+server/records.csv
+
+Environment files
+
+.env
+client/.env
+server/.env
+
+Build files
+
+client/buildnode_modules/
